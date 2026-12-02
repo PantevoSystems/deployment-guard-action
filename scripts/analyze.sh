@@ -76,7 +76,7 @@ command -v git  >/dev/null 2>&1 || die "'git' wird benötigt, ist aber nicht ins
 command -v curl >/dev/null 2>&1 || die "'curl' wird benötigt, ist aber nicht installiert."
 
 if [ -z "${GUARD_API_KEY:-}" ]; then
-  die "api-key ist leer. Lege das Secret GUARD_API_KEY an und übergib es mit 'api-key: \${{ secrets.GUARD_API_KEY }}'. API Key: https://www.pantevosystems.com/signup"
+  die "api-key ist leer. Lege das Secret GUARD_API_KEY an und übergib es mit 'api-key: \${{ secrets.GUARD_API_KEY }}'. API Key: https://deployment-guard.com/de/signup"
 fi
 case "$GUARD_API_KEY" in
   *$'\n'*|*$'\r'*) die "api-key enthält Zeilenumbrüche — bitte das Secret prüfen." ;;

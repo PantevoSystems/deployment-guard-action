@@ -1,10 +1,10 @@
 # 🛡️ Deployment Guard Action
 
-[![Deployment Guard](https://api.pantevosystems.com/badge/2Yg2FpGsCnQ60zKgsURzH5fk3myKtoX5.svg)](https://www.pantevosystems.com)
+[![Deployment Guard](https://api.pantevosystems.com/badge/2Yg2FpGsCnQ60zKgsURzH5fk3myKtoX5.svg)](https://deployment-guard.com/en)
 
 Release gate for pull requests from people and AI agents (Copilot, Claude, Cursor and others). Rules in your repo decide what merges automatically, who has to review and what is blocked, with the reasons on the PR. Plus a deterministic risk score from 0 to 100. No language model decides, no source code leaves the pipeline.
 
-**By [PantevoSystems](https://www.pantevosystems.com)** · [Deutsch](README.de.md)
+**By [PantevoSystems](https://pantevosystems.com)** · [Deutsch](README.de.md)
 
 ---
 
@@ -419,7 +419,7 @@ After the analysis the score breakdown is printed as well — each factor with i
 
 ## Getting an API key
 
-1. [pantevosystems.com/signup](https://www.pantevosystems.com/signup) → Free plan (no credit card)
+1. [deployment-guard.com/signup](https://deployment-guard.com/en/signup) → Free plan (no credit card)
 2. Store the key as a GitHub secret: **Settings → Secrets and variables → Actions → New repository secret → `GUARD_API_KEY`**
 3. Add the action to your workflow — done
 
@@ -430,10 +430,10 @@ After the analysis the score breakdown is printed as well — each factor with i
 Show the latest risk score of your repository right in your README — like the one at the top of this page:
 
 ```markdown
-[![Deployment Guard](https://api.pantevosystems.com/badge/YOUR-TOKEN.svg)](https://www.pantevosystems.com)
+[![Deployment Guard](https://api.pantevosystems.com/badge/YOUR-TOKEN.svg)](https://deployment-guard.com/en)
 ```
 
-Create the badge in the [dashboard](https://www.pantevosystems.com/dashboard) under **Settings → Integrations → Score badge**, then copy the generated Markdown. The colour follows your own thresholds — green below WARN, orange in between, red from BLOCKED upwards.
+Create the badge in the [dashboard](https://deployment-guard.com/en/dashboard) under **Settings → Integrations → Score badge**, then copy the generated Markdown. The colour follows your own thresholds — green below WARN, orange in between, red from BLOCKED upwards.
 
 The URL carries a random token. Neither the repository name nor your account can be derived from it, and the only thing it exposes is the current score. You can revoke a badge from the dashboard at any time.
 
@@ -441,7 +441,7 @@ The URL carries a random token. Neither the repository name nor your account can
 
 ## Links
 
-- 🌐 [pantevosystems.com](https://www.pantevosystems.com)
-- 📊 [Dashboard](https://www.pantevosystems.com/dashboard)
-- 🚀 [Get an API key](https://www.pantevosystems.com/signup)
+- 🌐 [deployment-guard.com](https://deployment-guard.com/en)
+- 📊 [Dashboard](https://deployment-guard.com/en/dashboard)
+- 🚀 [Get an API key](https://deployment-guard.com/en/signup)
 - 📧 [support@pantevosystems.com](mailto:support@pantevosystems.com)
